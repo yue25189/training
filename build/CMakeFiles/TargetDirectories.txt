@@ -1,0 +1,3 @@
+/home/yue/demo/build/CMakeFiles/bar.dir
+/home/yue/demo/build/CMakeFiles/edit_cache.dir
+/home/yue/demo/build/CMakeFiles/rebuild_cache.dir
